@@ -1,0 +1,44 @@
+:root {
+  --bg: #eef1f6;
+  --surface: #ffffff;
+  --surface-muted: #f6f7fb;
+  --surface-hover: #eef0f6;
+  --border: #e6e8f0;
+  --border-strong: #d4d7e3;
+  --text-strong: #1c1f2a;
+  --text-muted: #6b7180;
+  --text-faint: #a1a6b3;
+  --accent: #6c5ce7;
+  --accent-hover: #5b4bd6;
+  --accent-soft: #efecfd;
+  --danger: #e5484d;
+  --danger-soft: #fdecec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  background-image: radial-gradient(circle at 15% 10%, #f4f1ff 0%, transparent 45%),
+    radial-gradient(circle at 85% 90%, #eef9ff 0%, transparent 45%);
+  background-attachment: fixed;
+  color: var(--text-strong);
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
